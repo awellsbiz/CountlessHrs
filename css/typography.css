@@ -1,0 +1,27 @@
+h1,
+.h1 {
+  font-size: clamp(2.25rem, 5.5vw, 4.5rem);
+  line-height: 1.1;
+}
+
+.heading-2 {
+  font-size: clamp(1.75rem, 4vw, 3rem);
+}
+
+.heading-3 {
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.heading-5,
+.heading-6,
+.heading-7 {
+  font-size: clamp(1.125rem, 2vw, 1.5rem);
+}
+
+p,
+.text-block-2,
+.text-block-3,
+.text-block-4 {
+  font-size: clamp(1rem, 1.1vw, 1.125rem);
+  line-height: 1.6;
+}
